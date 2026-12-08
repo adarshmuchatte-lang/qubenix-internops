@@ -1,0 +1,13 @@
+**/node_modules/
+**/.env
+**/dist/
+**/coverage/
+.DS_Store
+*.log
+
+# Keep local environment files private
+**/.env*
+!**/.env.example
+
+# Ignore local backup files
+**/*.bak
